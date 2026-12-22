@@ -12,8 +12,8 @@ Use the platform ZIP from [Releases](https://github.com/Manodasruthi/Seven-Proje
 
 | Platform | Package | Launch |
 |---|---|---|
-| Windows 10 or 11 x64 | Seven_Projects_Offline_Windows.zip | Double-click `START.bat` |
-| Ubuntu Desktop 24.04 x86-64 | Seven_Projects_Offline_Ubuntu.zip | Run `bash start.sh` |
+| Windows 10 or 11 x64 | [Download Windows ZIP](https://github.com/Manodasruthi/Seven-Projects-Offline/archive/refs/tags/v1.0.0-Windows.zip) | Double-click `START.bat` |
+| Ubuntu Desktop 24.04 x86-64 | [Download Ubuntu ZIP](https://github.com/Manodasruthi/Seven-Projects-Offline/archive/refs/tags/v1.0.0-Ubuntu.zip) | Run `bash start.sh` |
 
 **First run** — Extract everything into a writable folder. Choose **6**, press Enter for camera 0 and face the camera. A green box should follow your face. Focus the video window and press **Q** to return. Choose **0** to exit.
 
